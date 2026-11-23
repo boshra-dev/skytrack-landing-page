@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SkyTrack helps you plan, organize, and manage your tasks with ease."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>SkyTrack Task Management</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <img src="assets/logo-removebg-preview.png" alt="Skytrack logo" />
+      <nav>
+        <ul id="myList">
+          <li class="active link"><a href="#home">Home</a></li>
+          <li class="link"><a href="#Features">Features</a></li>
+          <li class="link"><a href="#Pricing">Pricing</a></li>
+          <li class="link"><a href="#About">About</a></li>
+        </ul>
+      </nav>
+      <div class="icon-and-btn">
+        <button class="getStarted-btn">Get Started</button>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-menu preview-icon menu-icon"
+        >
+          <path d="M4 5h16" />
+          <path d="M4 12h16" />
+          <path d="M4 19h16" />
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-x preview-icon x-icon"
+        >
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero-container section-container">
+        <div>
+          <p class="hero-notice section-subtitle">WORK SMARTER, NOT HARDER</p>
+          <h1>Your Tasks.<br />Organized Beautifully.</h1>
+          <p class="hero-paragraph">
+            SkyTrack is a modern task management app designed to help you stay
+            focused, productive, and in control wherever you are.
+          </p>
+          <div class="buttons-container">
+            <button
+              data-plan="Free"
+              data-description="Get started with the essentials of productivity."
+            >
+              Start for Free
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-move-right preview-icon"
+              >
+                <path d="M18 8L22 12L18 16" />
+                <path d="M2 12H22" />
+              </svg>
+            </button>
+            <button class="watch-btn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-play preview-icon"
+              >
+                <path
+                  d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+                />
+              </svg>
+              Watch Video
+            </button>
+          </div>
+          <div class="users-container">
+            <div class="profileImg-container">
+              <img class="profile-img" src="assets/man-profile.jpg" alt="" />
+              <img class="profile-img" src="assets/women2-profile.jpg" alt="" />
+              <img class="profile-img" src="assets/man2-profile.jpg" alt="" />
+              <img class="profile-img" src="assets/women-profile.jpg" alt="" />
+            </div>
+            <p>Plan better. Achieve more.</p>
+          </div>
+        </div>
+        <img
+          class="hero-img"
+          src="assets/hero-img.jpg"
+          alt="SkyTrack task management dashboard"
+        />
+
+        <div id="modal-container" role="dialog" aria-modal="true">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-x preview-icon"
+            id="modal-close"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+          <video controls playsinline preload="metadata">
+            <source src="assets/demo.mp4" />
+          </video>
+        </div>
+
+        <div id="modal-container2" role="dialog" aria-modal="true">
+          <div id="modal-content">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-x preview-icon"
+              id="modal2-close"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+
+            <div id="form-view">
+              <h2 id="modal-title">Start with SkyTrack</h2>
+              <p id="modal-description">
+                Get a preview of a more organized workflow.
+              </p>
+            </div>
+
+            <form novalidate>
+              <label for="name">Your name</label>
+              <input
+                type="text"
+                id="name"
+                required
+                minlength="3"
+                placeholder="Enter your name"
+              />
+              <p id="nameError"></p>
+
+              <label for="email">Email address</label>
+              <input
+                type="email"
+                id="email"
+                required
+                placeholder="Enter your email"
+              />
+              <p id="emailError"></p>
+
+              <button type="submit">Continue</button>
+            </form>
+            <div hidden id="success-msg">
+              <svg
+                id="check-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check-big preview-icon"
+              >
+                <path d="M21.801 10A10 10 0 1 1 17 3.335" />
+                <path d="m9 11 3 3L22 4" />
+              </svg>
+              <h2>You're All Set!</h2>
+              <p>
+                Thanks for exploring SkyTrack. You're one step closer to a more
+                organized workflow.
+              </p>
+              <button id="explore-btn">Explore Features</button>
+            </div>
+            <p class="demo-notes">
+              This is a demo form. No account will be created and no information
+              will be submitted.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="Features">
+        <div class="section-container">
+          <p class="section-subtitle">WHY SKYTRACK?</p>
+          <h2 class="section-title">Everything You Need in One Place</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon feature-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <h3>Stay Organized</h3>
+              <p>
+                Keep all your tasks, deadlines and notes in one simple workspace
+              </p>
+            </div>
+            <div class="feature-card">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-calendar-days preview-icon feature-icon"
+              >
+                <path d="M8 2v3" />
+                <path d="M16 2v3" />
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18" />
+                <path d="M8 13h.01" />
+                <path d="M12 13h.01" />
+                <path d="M16 13h.01" />
+                <path d="M8 17h.01" />
+                <path d="M12 17h.01" />
+                <path d="M16 17h.01" />
+              </svg>
+              <h3>Plan Ahead</h3>
+              <p>
+                Use the calendar view to never miss an important date again.
+              </p>
+            </div>
+            <div class="feature-card">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-smartphone preview-icon feature-icon"
+              >
+                <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                <path d="M12 18h.01" />
+              </svg>
+              <h3>Access Anywhere</h3>
+              <p>
+                Access your workspace from your devices and stay productive on
+                the go.
+              </p>
+            </div>
+            <div class="feature-card">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-users preview-icon feature-icon"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <circle cx="9" cy="7" r="4" />
+              </svg>
+              <h3>Work Better Together</h3>
+              <p>Collaborate with your team and get more done, faster.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="Steps" class="section-container">
+        <div>
+          <p class="section-subtitle">SIMPLE STEPS</p>
+          <h2 class="section-title">How It Works</h2>
+          <p>Get started in just a few minutes and take control of your day.</p>
+          <button class="getStarted-btn">Get Started</button>
+        </div>
+        <div class="steps-container">
+          <div>
+            <p class="step-num">1</p>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-user-round preview-icon"
+            >
+              <circle cx="12" cy="8" r="5" />
+              <path d="M20 21a8 8 0 0 0-16 0" />
+            </svg>
+            <h3>Create Your Account</h3>
+            <p class="step-desc">Sign up quickly with your email address</p>
+          </div>
+          <div>
+            <p class="step-num">2</p>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-square-text preview-icon"
+            >
+              <rect width="18" height="18" x="3" y="3" rx="2" />
+              <path d="M7 8h8" />
+              <path d="M7 12h10" />
+              <path d="M7 16h6" />
+            </svg>
+            <h3>Add Your Tasks</h3>
+            <p class="step-desc">Write down what you need to get done</p>
+          </div>
+          <div>
+            <p class="step-num">3</p>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-rocket preview-icon feature-icon"
+            >
+              <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+              <path
+                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"
+              />
+              <path
+                d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"
+              />
+              <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" />
+            </svg>
+            <h3>Stay Productive</h3>
+            <p class="step-desc">Track your progress and achieve your goals</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="Pricing" class="section-container">
+        <p class="section-subtitle">PRICING</p>
+        <h2 class="section-title">Choose Your Plan</h2>
+        <p>Simple plans for a more productive day.</p>
+        <div class="pricing-cards">
+          <div class="pricing-card">
+            <div class="plan-name">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-rocket preview-icon feature-icon"
+              >
+                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                <path
+                  d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"
+                />
+                <path
+                  d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"
+                />
+                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" />
+              </svg>
+              <h3>Free</h3>
+            </div>
+
+            <h4>$0<sub>/month</sub></h4>
+            <hr />
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Basic task management</p>
+            </div>
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Personal workspace</p>
+            </div>
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Daily planning</p>
+            </div>
+            <button
+              data-plan="Free"
+              data-description="Get started with the essentials of productivity."
+            >
+              Get Started
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-move-right preview-icon"
+              >
+                <path d="M18 8L22 12L18 16" />
+                <path d="M2 12H22" />
+              </svg>
+            </button>
+          </div>
+          <div class="pricing-card pro">
+            <div class="plan-name">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-star preview-icon feature-icon"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <h3>Pro</h3>
+            </div>
+
+            <h4>$8<sub>/month</sub></h4>
+            <hr />
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Everything in Free</p>
+            </div>
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Advanced planning</p>
+            </div>
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Progress tracking</p>
+            </div>
+            <button
+              data-plan="Pro"
+              data-description="Unlock more ways to organize and manage your work."
+            >
+              Choose Pro
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-move-right preview-icon"
+              >
+                <path d="M18 8L22 12L18 16" />
+                <path d="M2 12H22" />
+              </svg>
+            </button>
+          </div>
+          <div class="pricing-card">
+            <div class="plan-name">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-users preview-icon feature-icon"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+              </svg>
+              <h3>Team</h3>
+            </div>
+
+            <h4>$15<sub>/user/month</sub></h4>
+            <hr />
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Everything in Pro</p>
+            </div>
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Team collaboration</p>
+            </div>
+            <div class="plan-feature">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-circle-check preview-icon"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 9-5.5 5.5L8 12" />
+              </svg>
+              <p>Shared workspace</p>
+            </div>
+            <button
+              data-plan="Team"
+              data-description="Bring your team together and work smarter."
+            >
+              Choose Team
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-move-right preview-icon"
+              >
+                <path d="M18 8L22 12L18 16" />
+                <path d="M2 12H22" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="About" class="section-container">
+        <p class="section-subtitle">ABOUT</p>
+        <div class="about-content">
+          <img
+            src="assets/aboutImg.jpg"
+            alt="SkyTrack task management dashboard displayed on a laptop"
+          />
+          <div class="about-text">
+            <h2>About SkyTrack</h2>
+            <h3>A smarter way to plan, organize, and get more done.</h3>
+            <p>
+              SkyTrack is a modern productivity tool designed to help you stay
+              focused, manage your tasks, and achieve your goals, all in one
+              simple and beautiful workspace.
+            </p>
+
+            <section class="about-features">
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-circle-check preview-icon"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="m16 9-5.5 5.5L8 12" />
+                </svg>
+                <h3>Stay Organized</h3>
+              </div>
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-zap preview-icon"
+                >
+                  <path
+                    d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"
+                  />
+                </svg>
+                <h3>Work Smarter</h3>
+              </div>
+              <div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-chart-no-axes-column-increasing preview-icon"
+                >
+                  <path d="M5 21v-6" />
+                  <path d="M12 21V9" />
+                  <path d="M19 21V3" />
+                </svg>
+                <h3>Achieve More</h3>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="Footer" class="section-container">
+      <div class="footer-links">
+        <div class="logo-container">
+          <img
+            src="assets/footer-logo-removebg-preview (1).png"
+            alt="SkyTrack"
+          />
+          <p>plan . organize . achieve</p>
+        </div>
+        <div class="tabs">
+          <h3>Product</h3>
+          <a href="#Features">Features</a>
+          <a href="#Pricing">Pricing</a>
+        </div>
+        <div class="tabs">
+          <h3>Company</h3>
+          <a href="#About">About</a>
+          <!-- <p>Blog</p>
+        <p>Careers</p> -->
+        </div>
+        <div class="tabs">
+          <h3>Get Started</h3>
+          <button
+            data-plan="Free"
+            data-description="Get started with the essentials of productivity."
+          >
+            Start for Free
+          </button>
+          <a href="#Features">Explore Features</a>
+          <a href="#Pricing">View Plans</a>
+        </div>
+        <div class="tabs">
+          <h3>Resources</h3>
+          <a href="#Steps">How It Works</a>
+          <button class="watch-btn">Watch Demo</button>
+        </div>
+      </div>
+      <hr />
+
+      <p class="rights">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-circle-letter-c preview-icon"
+        >
+          <path d="M15 9.354a4 4 0 1 0 0 5.292" />
+          <circle cx="12" cy="12" r="10" />
+        </svg>
+        2026 SkyTrack. All rights reserved.
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
