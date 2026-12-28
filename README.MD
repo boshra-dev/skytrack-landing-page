@@ -50,6 +50,7 @@ No additional dependencies or build tools are required.
 Demo
 
 Live Demo: https://skytrack-landing-page.netlify.app/
+- Video Demo: https://www.youtube.com/watch?v=w6W50o0gZKw
 
 Notes
 
